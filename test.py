@@ -27,7 +27,7 @@ from magenta.models.sketch_rnn.rnn import *
 np.set_printoptions(precision=8, edgeitems=6, linewidth=200, suppress=True)
 
 # Path for the sketch-rnn folder
-path = 'D:/Documenti/UNI/magenta/magenta/models/sketch_rnn/'
+path = '/home/giuliano/UNI/TESI/magenta/magenta/models/sketch_rnn/'
 
 
 # =========================== UTILITIES ======================================
@@ -286,7 +286,7 @@ def main(arguments):
     more = True
 
     while more:
-        params = input(message).split()
+        params = raw_input(message).split()
         if len(params) == 0:
             more = False
         else:
