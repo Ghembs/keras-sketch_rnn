@@ -27,7 +27,7 @@ from magenta.models.sketch_rnn.rnn import *
 np.set_printoptions(precision=8, edgeitems=6, linewidth=200, suppress=True)
 
 # Path for the sketch-rnn folder
-path = 'D:/Documenti/UNI/magenta/magenta/models/sketch_rnn/'
+path = '/home/giuliano/UNI/TESI/magenta/magenta/models/sketch_rnn/'
 
 
 # =========================== UTILITIES ======================================
@@ -210,7 +210,7 @@ def conditional_generation(model, operation, temp, datasets, wrong = False):
         i = 0
         while i < 1:
             try:
-                i = int(input("Insert number of pictures to generate from single sample "
+                i = int(raw_input("Insert number of pictures to generate from single sample "
                               "(blank for 1):\n"))
             except ValueError:
                 i = 1
@@ -294,7 +294,7 @@ def main(arguments):
     more = True
 
     while more:
-        params = input(message).split()
+        params = raw_input(message).split()
         if len(params) == 0:
             more = False
         else:
